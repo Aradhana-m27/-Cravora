@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse a restaurant's Cravora menu.">
+    <title>Restaurant Menu | Cravora</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/customer.css">
+</head>
+
+<body class="restaurant-menu-page">
+    <header class="navbar">
+        <a href="index.html" class="logo">Cravora<span>.</span></a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="restaurants.html" class="active" aria-current="page">Restaurants</a>
+            <a href="my-orders.html">My Orders</a>
+            <a href="admin-dashboard.html" class="admin-portal-link"><span aria-hidden="true">♙</span> Admin Portal</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-link">🛒 Cart</a>
+            <a href="login.html" class="btn btn-outline">Login</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="listing-hero menu-hero" id="menu-hero" aria-labelledby="menu-restaurant-name">
+            <div class="listing-hero-overlay">
+                <div class="listing-hero-content">
+                    <a href="restaurants.html" class="listing-back-link">← Back to restaurants</a>
+                    <span class="eyebrow" id="menu-cuisine">CRAVORA KITCHEN</span>
+                    <h1 id="menu-restaurant-name">A lovely menu is waiting.</h1>
+                    <span class="availability-label restaurant-availability-label" id="menu-restaurant-availability" hidden>Currently unavailable</span>
+                    <p id="menu-restaurant-description">Browse the menu and find your next favourite.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-content-section" aria-labelledby="menu-heading">
+            <div class="menu-summary" aria-label="Restaurant details">
+                <span class="restaurant-rating" id="menu-rating">★ —</span>
+                <span id="menu-delivery-time">Delivery time varies</span>
+                <span id="menu-delivery-fee">Delivery fee varies</span>
+            </div>
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">SOMETHING DELICIOUS, MADE WITH CARE</span>
+                    <h2 id="menu-heading">Our menu</h2>
+                </div>
+            </div>
+
+            <div class="menu-controls">
+                <label class="restaurant-search" for="menu-search">
+                    <span aria-hidden="true">⌕</span>
+                    <input id="menu-search" type="search" placeholder="Search this menu" autocomplete="off">
+                </label>
+
+                <label class="restaurant-filter-label" for="menu-category-filter">Category</label>
+                <select id="menu-category-filter" class="restaurant-filter">
+                    <option value="all">All items</option>
+                </select>
+            </div>
+
+            <div class="menu-grid" id="menu-grid">
+                <article class="menu-item-card" data-restaurant="little-cherry-patisserie" data-category="desserts" data-search="cherry berry tart pastry berries cream">
+                    <img src="assets/images/popular-berry-tart.jpg" alt="Fresh berry tart with a golden pastry crust">
+                    <div class="menu-item-content">
+                        <span class="menu-item-category">DESSERTS</span>
+                        <h3>Cherry Berry Tart</h3>
+                        <p>Buttery pastry filled with bright berries and silky cream.</p>
+                        <div class="menu-item-footer"><strong>₹349</strong><button type="button" class="btn btn-primary" disabled aria-disabled="true">Add · coming soon</button></div>
+                    </div>
+                </article>
+
+                <article class="menu-item-card" data-restaurant="little-cherry-patisserie" data-category="pastries" data-search="butter croissant pastry flaky">
+                    <img src="assets/images/category-pastries.jpg" alt="A display of flaky freshly baked pastries">
+                    <div class="menu-item-content">
+                        <span class="menu-item-category">PASTRIES</span>
+                        <h3>All-Butter Croissant</h3>
+                        <p>Golden, flaky layers with a tender buttery centre.</p>
+                        <div class="menu-item-footer"><strong>₹189</strong><button type="button" class="btn btn-primary" disabled aria-disabled="true">Add · coming soon</button></div>
+                    </div>
+                </article>
+
+                <article class="menu-item-card" data-restaurant="little-cherry-patisserie" data-category="desserts" data-search="chocolate velvet cake dessert cocoa cream">
+                    <img src="assets/images/popular-chocolate-cake.jpg" alt="A rich chocolate cake topped with chocolate cream">
+                    <div class="menu-item-content">
+                        <span class="menu-item-category">DESSERTS</span>
+                        <h3>Chocolate Velvet Cake</h3>
+                        <p>Soft chocolate layers with smooth, cocoa-rich frosting.</p>
+                        <div class="menu-item-footer"><strong>₹299</strong><button type="button" class="btn btn-primary" disabled aria-disabled="true">Add · coming soon</button></div>
+                    </div>
+                </article>
+
+                <article class="menu-item-card" data-restaurant="sunday-sauce-kitchen" data-category="mains" data-search="sunday tomato pasta italian parmesan herbs">
+                    <img src="assets/images/popular-pasta.jpg" alt="A plate of pasta finished with sauce and herbs">
+                    <div class="menu-item-content">
+                        <span class="menu-item-category">MAINS</span>
+                        <h3>Sunday Tomato Pasta</h3>
+                        <p>Slow-simmered tomato sauce, parmesan, and fresh herbs.</p>
+                        <div class="menu-item-footer"><strong>₹429</strong><button type="button" class="btn btn-primary" disabled aria-disabled="true">Add · coming soon</button></div>
+                    </div>
+                </article>
+
+                <article class="menu-item-card" data-restaurant="sunday-sauce-kitchen" data-category="vegetarian" data-search="garden roasted vegetable vegetarian ratatouille">
+                    <img src="assets/images/category-vegetarian.jpg" alt="A colourful roasted vegetable dish">
+                    <div class="menu-item-content">
+                        <span class="menu-item-category">VEGETARIAN</span>
+                        <h3>Garden Vegetable Bake</h3>
+                        <p>Seasonal vegetables baked with tomato and fragrant herbs.</p>
+                        <div class="menu-item-footer"><strong>₹379</strong><button type="button" class="btn btn-primary" disabled aria-disabled="true">Add · coming soon</button></div>
+                    </div>
+                </article>
+
+                <article class="menu-item-card" data-restaurant="sunday-sauce-kitchen" data-category="desserts" data-search="chocolate velvet cake dessert cocoa cream">
+                    <img src="assets/images/popular-chocolate-cake.jpg" alt="A rich chocolate cake topped with chocolate cream">
+                    <div class="menu-item-content">
+                        <span class="menu-item-category">DESSERTS</span>
+                        <h3>Chocolate Velvet Cake</h3>
+                        <p>Soft chocolate layers with smooth, cocoa-rich frosting.</p>
+                        <div class="menu-item-footer"><strong>₹299</strong><button type="button" class="btn btn-primary" disabled aria-disabled="true">Add · coming soon</button></div>
+                    </div>
+                </article>
+
+                <article class="menu-item-card" data-restaurant="golden-hour-cafe" data-category="drinks" data-search="golden hour iced coffee caramel cafe drink">
+                    <img src="assets/images/category-drinks.jpg" alt="Two iced coffee drinks being prepared">
+                    <div class="menu-item-content">
+                        <span class="menu-item-category">DRINKS</span>
+                        <h3>Golden Hour Iced Coffee</h3>
+                        <p>Chilled coffee with a creamy finish and a little sweetness.</p>
+                        <div class="menu-item-footer"><strong>₹189</strong><button type="button" class="btn btn-primary" disabled aria-disabled="true">Add · coming soon</button></div>
+                    </div>
+                </article>
+
+                <article class="menu-item-card" data-restaurant="golden-hour-cafe" data-category="desserts" data-search="chocolate velvet cake dessert cocoa cream">
+                    <img src="assets/images/popular-chocolate-cake.jpg" alt="A rich chocolate cake topped with chocolate cream">
+                    <div class="menu-item-content">
+                        <span class="menu-item-category">DESSERTS</span>
+                        <h3>Chocolate Velvet Cake</h3>
+                        <p>Soft chocolate layers with smooth, cocoa-rich frosting.</p>
+                        <div class="menu-item-footer"><strong>₹299</strong><button type="button" class="btn btn-primary" disabled aria-disabled="true">Add · coming soon</button></div>
+                    </div>
+                </article>
+            </div>
+
+            <p class="menu-empty-state" id="menu-empty-state" hidden>No menu items match. Try another search or category.</p>
+            <p class="menu-action-message" id="menu-action-message" role="status" aria-live="polite"></p>
+            <p class="sample-data-note" id="menu-data-note">Menu items, prices, and restaurant details are sample content. Cart and ordering will be connected in a later step.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">Cravora<span>.</span></a>
+        <p>Your cravings, our passion. 🍒</p>
+        <small>© 2026 Cravora. Made with love and a little butter.</small>
+    </footer>
+
+    <script src="js/api.js" defer></script>
+    <script src="js/menu.js" defer></script>
+</body>
+</html>

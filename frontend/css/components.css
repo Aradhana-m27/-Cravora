@@ -1,0 +1,342 @@
+
+/* ========================================
+   CHERRY & BUTTER — REUSABLE COMPONENTS
+======================================== */
+
+/* ---------- SEARCH BAR ---------- */
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--white);
+    border: 1.5px solid var(--gold);
+    border-radius: 50px;
+    padding: 8px 10px 8px 20px;
+    box-shadow: var(--shadow-warm);
+}
+
+.search-bar input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text);
+    padding: 10px 0;
+}
+
+.search-bar input::placeholder {
+    color: #9A8187;
+}
+
+.search-bar button {
+    background: var(--cherry);
+    color: var(--white);
+    border: none;
+    border-radius: 50px;
+    padding: 12px 22px;
+    font-weight: 700;
+    transition: background 0.25s ease;
+}
+
+.search-bar button:hover {
+    background: var(--cherry-hover);
+}
+
+/* ---------- LOCATION SELECTOR ---------- */
+
+.location-selector {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #FFF0E5;
+    border: 1px solid rgba(232, 194, 122, 0.6);
+    border-radius: 50px;
+    padding: 10px 15px;
+    color: var(--bordeaux);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* ---------- GOLD STICKERS ---------- */
+
+.food-sticker {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    z-index: 2;
+    background: var(--gold);
+    color: var(--bordeaux);
+    padding: 8px 13px;
+    border-radius: 50px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    transform: rotate(-5deg);
+    box-shadow: 0 4px 12px rgba(58, 13, 27, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.food-card:hover .food-sticker {
+    transform: rotate(4deg) scale(1.05);
+}
+
+.sticker-bestseller {
+    background: var(--gold);
+}
+
+.sticker-new {
+    background: #F6D6DE;
+    color: var(--cherry);
+}
+
+.sticker-discount {
+    background: var(--cherry);
+    color: var(--white);
+}
+
+/* ---------- BADGES ---------- */
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.badge-delivered {
+    background: #E1F3E6;
+    color: var(--green);
+}
+
+.badge-preparing {
+    background: #FFF0CE;
+    color: #946000;
+}
+
+.badge-error {
+    background: #FCE4E4;
+    color: var(--error-red);
+}
+
+/* ---------- PRICE AND DISCOUNT ---------- */
+
+.price-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.original-price {
+    color: #9A8187;
+    text-decoration: line-through;
+    font-size: 0.9rem;
+}
+
+.discount-label {
+    color: var(--green);
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+
+/* ---------- RATING ---------- */
+
+.rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.rating-stars {
+    color: var(--gold);
+    letter-spacing: 2px;
+}
+
+/* ---------- OFFER RIBBON ---------- */
+
+.offer-ribbon {
+    background: var(--cherry);
+    color: var(--white);
+    text-align: center;
+    padding: 12px 20px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.offer-ribbon strong {
+    color: var(--gold);
+}
+
+/* ---------- DIVIDERS ---------- */
+
+.gold-divider {
+    width: 75px;
+    height: 3px;
+    background: var(--gold);
+    border-radius: 10px;
+    margin: 18px auto;
+}
+
+.decorative-divider {
+    height: 30px;
+    background: var(--ivory);
+    border-radius: 0 0 50% 50%;
+}
+
+/* ---------- ROUND ICONS ---------- */
+
+.round-icon {
+    width: 55px;
+    height: 55px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: #FFF0E5;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    color: var(--cherry);
+    font-size: 1.5rem;
+}
+
+/* ---------- EMPTY STATES ---------- */
+
+.empty-state {
+    text-align: center;
+    padding: 55px 25px;
+    background: var(--white);
+    border: 1px solid rgba(232, 194, 122, 0.4);
+    border-radius: var(--radius-card);
+}
+
+.empty-state h2 {
+    font-family: var(--font-heading);
+    color: var(--bordeaux);
+    margin-bottom: 12px;
+}
+
+.empty-state p {
+    color: #71565D;
+    margin-bottom: 22px;
+}
+
+/* ---------- FORM ELEMENTS ---------- */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: var(--bordeaux);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 16px;
+    border: 1px solid #E7D5CB;
+    border-radius: 12px;
+    background: var(--white);
+    outline: none;
+    color: var(--text);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--cherry);
+    box-shadow: 0 0 0 3px rgba(176, 18, 58, 0.1);
+}
+
+/* ---------- MODALS ---------- */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(58, 13, 27, 0.55);
+}
+
+.modal-content {
+    width: min(500px, 100%);
+    background: var(--ivory);
+    border: 1px solid var(--gold);
+    border-radius: 22px;
+    padding: 30px;
+    box-shadow: var(--shadow-hover);
+}
+
+/* ---------- MOBILE BOTTOM CART ---------- */
+
+.mobile-cart-bar {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    padding: 14px 20px;
+    background: var(--white);
+    border-top: 1px solid var(--gold);
+    box-shadow: 0 -5px 20px rgba(58, 13, 27, 0.08);
+}
+
+.mobile-cart-bar .btn {
+    width: 100%;
+}
+
+/* ---------- ACCESSIBILITY ---------- */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+    .search-bar {
+        width: 100%;
+    }
+
+    .search-bar button {
+        padding: 11px 16px;
+    }
+
+    .mobile-cart-bar {
+        display: block;
+    }
+
+    body {
+        padding-bottom: 75px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

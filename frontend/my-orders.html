@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review and track your Cravora orders.">
+    <title>My Orders | Cravora</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/customer.css">
+</head>
+
+<body class="orders-page">
+    <header class="navbar">
+        <a href="index.html" class="logo">Cravora<span>.</span></a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="my-orders.html" class="active" aria-current="page">My Orders</a>
+            <a href="admin-dashboard.html" class="admin-portal-link"><span aria-hidden="true">♙</span> Admin Portal</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-link">🛒 Cart</a>
+            <a href="login.html" class="btn btn-outline">Login</a>
+        </div>
+    </header>
+
+    <main class="orders-content">
+        <section class="orders-section" aria-labelledby="orders-title">
+            <div class="orders-page-heading">
+                <span class="eyebrow">GOOD THINGS, ORDERED</span>
+                <h1 id="orders-title">My orders</h1>
+                <p id="orders-intro">Keep an eye on what’s on its way and revisit a past favourite.</p>
+            </div>
+
+            <div id="current-orders-list">
+            <section class="current-order-card" aria-labelledby="current-order-title">
+                <div class="order-card-heading">
+                    <div>
+                        <span class="restaurant-cuisine">CURRENT ORDER · SAMPLE PREVIEW</span>
+                        <h2 id="current-order-title">Little Cherry Patisserie</h2>
+                        <p>Order <strong>#CRV-1048</strong> · 19 Dec 2026, 7:15 PM</p>
+                    </div>
+                    <span class="badge badge-preparing">Preparing</span>
+                </div>
+
+                <ol class="order-progress" aria-label="Order progress">
+                    <li class="is-complete"><span class="progress-dot" aria-hidden="true">✓</span><span>Order placed</span></li>
+                    <li class="is-complete"><span class="progress-dot" aria-hidden="true">✓</span><span>Confirmed</span></li>
+                    <li class="is-current" aria-current="step"><span class="progress-dot" aria-hidden="true">3</span><span>Preparing</span></li>
+                    <li><span class="progress-dot" aria-hidden="true">4</span><span>On the way</span></li>
+                    <li><span class="progress-dot" aria-hidden="true">5</span><span>Delivered</span></li>
+                </ol>
+
+                <div class="current-order-details">
+                    <div>
+                        <span class="order-detail-label">IN THIS ORDER</span>
+                        <p>Cherry Berry Tart × 1 · All-Butter Croissant × 1 · Chocolate Velvet Cake × 1</p>
+                    </div>
+                    <div>
+                        <span class="order-detail-label">DELIVERY ADDRESS</span>
+                        <p>12 Rose Garden Road, Pune, Maharashtra 411001</p>
+                    </div>
+                    <div class="current-order-total">
+                        <span class="order-detail-label">SAMPLE TOTAL</span>
+                        <strong>₹872</strong>
+                    </div>
+                </div>
+            </section>
+            </div>
+
+            <section class="past-orders-section" aria-labelledby="past-orders-title">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">A LITTLE NOSTALGIA</span>
+                        <h2 id="past-orders-title">Past orders</h2>
+                    </div>
+                </div>
+
+                <div id="past-orders-list">
+                <article class="past-order-card">
+                    <img src="assets/images/popular-pasta.jpg" alt="A plate of pasta finished with sauce and herbs">
+                    <div class="past-order-info">
+                        <div class="past-order-heading">
+                            <div>
+                                <span class="restaurant-cuisine">SAMPLE ORDER · #CRV-0982</span>
+                                <h3>Sunday Sauce Kitchen</h3>
+                            </div>
+                            <span class="badge badge-delivered">Delivered</span>
+                        </div>
+                        <p>Sunday Tomato Pasta × 1 · Garden Vegetable Bake × 1</p>
+                        <span class="past-order-date">12 Dec 2026 · Sample total ₹808</span>
+                    </div>
+                    <div class="past-order-actions">
+                        <button type="button" class="btn btn-outline" disabled aria-disabled="true">Reorder coming soon</button>
+                        <a href="restaurant-menu.html?restaurant=sunday-sauce-kitchen" class="text-link">View menu →</a>
+                    </div>
+                </article>
+                </div>
+            </section>
+
+            <p class="orders-sample-note" id="orders-sample-note">Orders and delivery progress shown here are sample content. Your account and order history will be connected later.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">Cravora<span>.</span></a>
+        <p>Your cravings, our passion. 🍒</p>
+        <small>© 2026 Cravora. Made with love and a little butter.</small>
+    </footer>
+
+    <script src="js/api.js" defer></script>
+    <script src="js/orders.js" defer></script>
+</body>
+</html>

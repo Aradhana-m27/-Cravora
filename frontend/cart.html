@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review your Cravora basket before checkout.">
+    <title>Your Cart | Cravora</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/customer.css">
+</head>
+
+<body class="cart-page">
+    <header class="navbar">
+        <a href="index.html" class="logo">Cravora<span>.</span></a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="my-orders.html">My Orders</a>
+            <a href="admin-dashboard.html" class="admin-portal-link"><span aria-hidden="true">♙</span> Admin Portal</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-link active" aria-current="page">🛒 Cart</a>
+            <a href="login.html" class="btn btn-outline">Login</a>
+        </div>
+    </header>
+
+    <main class="cart-content">
+        <section class="cart-section" aria-labelledby="cart-title">
+            <div class="cart-page-heading">
+                <div>
+                    <a href="restaurants.html" class="cart-back-link">← Continue shopping</a>
+                    <span class="eyebrow">A LITTLE SOMETHING DELICIOUS</span>
+                    <h1 id="cart-title">Your cart</h1>
+                    <p class="cart-preview-note" id="cart-preview-note">Sample basket preview · sign in to load your account cart</p>
+                </div>
+                    <span class="cart-count-badge" id="cart-count">3 sample items</span>
+            </div>
+
+            <div class="cart-layout">
+                <div class="cart-items-panel">
+                    <div class="cart-restaurant-heading">
+                        <span class="round-icon" aria-hidden="true">✦</span>
+                        <div>
+                            <span class="restaurant-cuisine">YOUR ORDER IS FROM</span>
+                            <h2 id="cart-restaurant-name">Little Cherry Patisserie</h2>
+                        </div>
+                    </div>
+
+                    <div id="cart-items-list">
+                    <article class="cart-item">
+                        <img src="assets/images/popular-berry-tart.jpg" alt="Fresh berry tart with a golden pastry crust">
+                        <div class="cart-item-info">
+                            <span class="menu-item-category">DESSERTS</span>
+                            <h3>Cherry Berry Tart</h3>
+                            <p>Buttery pastry, bright berries, and silky cream.</p>
+                            <button type="button" class="cart-remove" disabled>Remove</button>
+                        </div>
+                        <div class="cart-item-actions">
+                            <strong>₹349</strong>
+                            <div class="quantity-control" aria-label="Quantity controls are not active yet">
+                                <button type="button" disabled aria-label="Decrease quantity">−</button>
+                                <span>1</span>
+                                <button type="button" disabled aria-label="Increase quantity">+</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="cart-item">
+                        <img src="assets/images/category-pastries.jpg" alt="A display of flaky freshly baked pastries">
+                        <div class="cart-item-info">
+                            <span class="menu-item-category">PASTRIES</span>
+                            <h3>All-Butter Croissant</h3>
+                            <p>Golden, flaky layers with a tender buttery centre.</p>
+                            <button type="button" class="cart-remove" disabled>Remove</button>
+                        </div>
+                        <div class="cart-item-actions">
+                            <strong>₹189</strong>
+                            <div class="quantity-control" aria-label="Quantity controls are not active yet">
+                                <button type="button" disabled aria-label="Decrease quantity">−</button>
+                                <span>1</span>
+                                <button type="button" disabled aria-label="Increase quantity">+</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="cart-item">
+                        <img src="assets/images/popular-chocolate-cake.jpg" alt="A rich chocolate cake topped with chocolate cream">
+                        <div class="cart-item-info">
+                            <span class="menu-item-category">DESSERTS</span>
+                            <h3>Chocolate Velvet Cake</h3>
+                            <p>Soft chocolate layers with cocoa-rich frosting.</p>
+                            <button type="button" class="cart-remove" disabled>Remove</button>
+                        </div>
+                        <div class="cart-item-actions">
+                            <strong>₹299</strong>
+                            <div class="quantity-control" aria-label="Quantity controls are not active yet">
+                                <button type="button" disabled aria-label="Decrease quantity">−</button>
+                                <span>1</span>
+                                <button type="button" disabled aria-label="Increase quantity">+</button>
+                            </div>
+                        </div>
+                    </article>
+                    </div>
+                </div>
+
+                <aside class="cart-summary" aria-labelledby="cart-summary-title">
+                    <h2 id="cart-summary-title">Order summary</h2>
+                    <div class="cart-summary-lines">
+                        <div><span>Subtotal</span><strong id="cart-subtotal">₹837</strong></div>
+                        <div><span id="cart-delivery-label">Sample delivery fee</span><strong id="cart-delivery-fee">₹35</strong></div>
+                        <div><span>Discount</span><strong id="cart-discount">₹0</strong></div>
+                    </div>
+
+                    <form class="cart-coupon-form">
+                        <label for="coupon-code">Have a coupon?</label>
+                        <div>
+                            <input id="coupon-code" type="text" placeholder="Enter code" disabled>
+                            <button type="button" class="btn btn-outline" disabled>Apply</button>
+                        </div>
+                    </form>
+
+                    <div class="cart-total-row">
+                        <span>Estimated total</span>
+                        <strong id="cart-total">₹872</strong>
+                    </div>
+                    <p class="cart-summary-note">Final charges will be calculated securely when checkout is connected.</p>
+                    <a href="checkout.html" id="cart-checkout-button" class="btn btn-primary cart-checkout-button" aria-disabled="true">Checkout coming soon</a>
+                    <a href="restaurants.html" class="cart-continue-link">Add something else →</a>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">Cravora<span>.</span></a>
+        <p>Your cravings, our passion. 🍒</p>
+        <small>© 2026 Cravora. Made with love and a little butter.</small>
+    </footer>
+
+    <script src="js/api.js" defer></script>
+    <script src="js/cart.js" defer></script>
+</body>
+</html>

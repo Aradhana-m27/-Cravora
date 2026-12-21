@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Cravora's restaurants and find something delicious.">
+    <title>Restaurants | Cravora</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/customer.css">
+</head>
+
+<body class="restaurant-page">
+    <header class="navbar">
+        <a href="index.html" class="logo">Cravora<span>.</span></a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="restaurants.html" class="active" aria-current="page">Restaurants</a>
+            <a href="my-orders.html">My Orders</a>
+            <a href="admin-dashboard.html" class="admin-portal-link"><span aria-hidden="true">♙</span> Admin Portal</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-link">🛒 Cart</a>
+            <a href="login.html" class="btn btn-outline">Login</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="listing-hero" id="restaurant-hero" aria-labelledby="listing-title">
+            <div class="listing-hero-overlay">
+                <div class="listing-hero-content">
+                    <a href="index.html" class="listing-back-link">← Back to home</a>
+                    <span class="eyebrow" id="listing-eyebrow">A TABLE FULL OF POSSIBILITIES</span>
+                    <h1 id="listing-title">Find something delicious.</h1>
+                    <p id="listing-description">Explore local favourites and choose what sounds good today.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="restaurant-listing-section" aria-labelledby="restaurant-list-title">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">GOOD THINGS ARE COOKING</span>
+                    <h2 id="restaurant-list-title">Explore restaurants</h2>
+                </div>
+            </div>
+
+            <div class="restaurant-filters">
+                <label class="restaurant-search" for="restaurant-search">
+                    <span aria-hidden="true">⌕</span>
+                    <input id="restaurant-search" type="search" placeholder="Search restaurants or cuisine" autocomplete="off">
+                </label>
+
+                <label class="restaurant-filter-label" for="cuisine-filter">Cuisine</label>
+                <select id="cuisine-filter" class="restaurant-filter">
+                    <option value="all">All cuisines</option>
+                    <option value="bakery">Bakery</option>
+                    <option value="italian">Italian</option>
+                    <option value="cafe">Café</option>
+                </select>
+            </div>
+
+            <div class="restaurant-grid" id="restaurant-grid">
+                <article class="restaurant-card" data-cuisine="bakery" data-categories="cakes pastries desserts" data-search="little cherry patisserie bakery cakes desserts pastries">
+                    <a class="restaurant-card-image" href="restaurant-menu.html?restaurant=little-cherry-patisserie" aria-label="View Little Cherry Patisserie menu">
+                        <img src="assets/images/hero-cherry-tart.jpg" alt="A display of berry and fruit tarts at a patisserie">
+                        <span class="restaurant-offer">A little sweetness</span>
+                    </a>
+                    <div class="restaurant-card-content">
+                        <div class="restaurant-card-heading">
+                            <div>
+                                <span class="restaurant-cuisine">BAKERY · DESSERTS</span>
+                                <h3>Little Cherry Patisserie</h3>
+                            </div>
+                            <span class="restaurant-rating">★ 4.9</span>
+                        </div>
+                        <p>Buttery pastries, berry tarts, and treats for every little celebration.</p>
+                        <div class="restaurant-card-footer">
+                            <span>20–30 min</span>
+                            <span>Sample delivery fee ₹35</span>
+                            <a href="restaurant-menu.html?restaurant=little-cherry-patisserie">View menu →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="restaurant-card" data-cuisine="italian" data-categories="mains vegetarian" data-search="sunday sauce kitchen italian pasta mains vegetarian">
+                    <a class="restaurant-card-image" href="restaurant-menu.html?restaurant=sunday-sauce-kitchen" aria-label="View Sunday Sauce Kitchen menu">
+                        <img src="assets/images/popular-pasta.jpg" alt="A freshly prepared pasta dish with tomato sauce">
+                        <span class="restaurant-offer">Comfort, served</span>
+                    </a>
+                    <div class="restaurant-card-content">
+                        <div class="restaurant-card-heading">
+                            <div>
+                                <span class="restaurant-cuisine">ITALIAN · COMFORT FOOD</span>
+                                <h3>Sunday Sauce Kitchen</h3>
+                            </div>
+                            <span class="restaurant-rating">★ 4.8</span>
+                        </div>
+                        <p>Slow-simmered sauces and generous plates made for sharing.</p>
+                        <div class="restaurant-card-footer">
+                            <span>25–35 min</span>
+                            <span>Sample delivery fee ₹40</span>
+                            <a href="restaurant-menu.html?restaurant=sunday-sauce-kitchen">View menu →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="restaurant-card" data-cuisine="cafe" data-categories="drinks desserts" data-search="golden hour cafe cafe drinks coffee desserts">
+                    <a class="restaurant-card-image" href="restaurant-menu.html?restaurant=golden-hour-cafe" aria-label="View Golden Hour Café menu">
+                        <img src="assets/images/category-drinks.jpg" alt="Two iced coffee drinks being prepared">
+                        <span class="restaurant-offer">Take a pause</span>
+                    </a>
+                    <div class="restaurant-card-content">
+                        <div class="restaurant-card-heading">
+                            <div>
+                                <span class="restaurant-cuisine">CAFÉ · DRINKS</span>
+                                <h3>Golden Hour Café</h3>
+                            </div>
+                            <span class="restaurant-rating">★ 4.7</span>
+                        </div>
+                        <p>Slow coffee, iced favourites, and a sweet bite on the side.</p>
+                        <div class="restaurant-card-footer">
+                            <span>15–25 min</span>
+                            <span>Sample delivery fee ₹25</span>
+                            <a href="restaurant-menu.html?restaurant=golden-hour-cafe">View menu →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <p class="restaurant-empty-state" id="restaurant-empty-state" hidden>No restaurants match that search. Try another name or cuisine.</p>
+            <p class="sample-data-note" id="restaurant-data-note">Restaurant details, ratings, and delivery fees shown here are sample content for the frontend preview.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">Cravora<span>.</span></a>
+        <p>Your cravings, our passion. 🍒</p>
+        <small>© 2026 Cravora. Made with love and a little butter.</small>
+    </footer>
+
+    <script src="js/api.js" defer></script>
+    <script src="js/restaurants.js" defer></script>
+</body>
+</html>

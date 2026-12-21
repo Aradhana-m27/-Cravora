@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Choose a delivery address and payment method for your Cravora order.">
+    <title>Checkout | Cravora</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/customer.css">
+</head>
+
+<body class="checkout-page">
+    <header class="navbar">
+        <a href="index.html" class="logo">Cravora<span>.</span></a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="my-orders.html">My Orders</a>
+            <a href="admin-dashboard.html" class="admin-portal-link"><span aria-hidden="true">♙</span> Admin Portal</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-link">🛒 Cart</a>
+            <a href="login.html" class="btn btn-outline">Login</a>
+        </div>
+    </header>
+
+    <main class="checkout-content">
+        <section class="checkout-section" aria-labelledby="checkout-title">
+            <div class="checkout-page-heading">
+                <a href="cart.html" class="cart-back-link">← Back to cart</a>
+                <span class="eyebrow">ALMOST TIME TO ENJOY</span>
+                <h1 id="checkout-title">Checkout</h1>
+                <p>Review your delivery details and payment choice.</p>
+            </div>
+
+            <div class="checkout-layout">
+                <form class="checkout-form" id="checkout-form">
+                    <section class="checkout-panel" aria-labelledby="contact-heading">
+                        <div class="checkout-panel-heading">
+                            <span class="checkout-step-number">01</span>
+                            <div>
+                                <h2 id="contact-heading">Contact details</h2>
+                                <p>Where can the restaurant reach you?</p>
+                            </div>
+                        </div>
+
+                        <div class="checkout-fields two-column-fields">
+                            <div class="form-group">
+                                <label for="customer-name">Full name</label>
+                                <input id="customer-name" name="recipient_name" type="text" autocomplete="name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="customer-phone">Phone number</label>
+                                <input id="customer-phone" name="phone_number" type="tel" autocomplete="tel" placeholder="Your phone number" required>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="checkout-panel" aria-labelledby="address-heading">
+                        <div class="checkout-panel-heading">
+                            <span class="checkout-step-number">02</span>
+                            <div>
+                                <h2 id="address-heading">Delivery address</h2>
+                                <p>Choose where your order should arrive.</p>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address-line">Street address</label>
+                            <input id="address-line" name="street_address" type="text" autocomplete="street-address" placeholder="House number and street" required>
+                        </div>
+                        <div class="checkout-fields two-column-fields">
+                            <div class="form-group">
+                                <label for="address-city">City</label>
+                                <input id="address-city" name="city" type="text" autocomplete="address-level2" placeholder="City" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="address-postal">Postal code</label>
+                                <input id="address-postal" name="postal_code" type="text" inputmode="numeric" autocomplete="postal-code" placeholder="Postal code" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="delivery-instructions">Delivery instructions <span>(optional)</span></label>
+                            <textarea id="delivery-instructions" name="delivery_instructions" rows="3" placeholder="Anything the delivery person should know?"></textarea>
+                        </div>
+                    </section>
+
+                    <fieldset class="checkout-panel payment-panel">
+                        <legend class="checkout-panel-heading">
+                            <span class="checkout-step-number">03</span>
+                            <span><strong>Payment method</strong><small>Choose how you’d like to pay.</small></span>
+                        </legend>
+
+                        <div class="payment-options">
+                            <label class="payment-option">
+                                <input type="radio" name="payment_method" value="upi">
+                                <span class="payment-option-icon" aria-hidden="true">↗</span>
+                                <span><strong>UPI</strong><small>Payment simulation</small></span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment_method" value="card">
+                                <span class="payment-option-icon" aria-hidden="true">▤</span>
+                                <span><strong>Debit or credit card</strong><small>Payment simulation</small></span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment_method" value="cash" checked>
+                                <span class="payment-option-icon" aria-hidden="true">₹</span>
+                                <span><strong>Cash on delivery</strong><small>Pay when your order arrives</small></span>
+                            </label>
+                        </div>
+                    </fieldset>
+                </form>
+
+                <aside class="checkout-summary" aria-labelledby="checkout-summary-title">
+                    <span class="restaurant-cuisine">SAMPLE ORDER · LITTLE CHERRY PATISSERIE</span>
+                    <h2 id="checkout-summary-title">Your order</h2>
+                    <div class="checkout-summary-items" id="checkout-summary-items">
+                        <div><span>Cherry Berry Tart × 1</span><strong>₹349</strong></div>
+                        <div><span>All-Butter Croissant × 1</span><strong>₹189</strong></div>
+                        <div><span>Chocolate Velvet Cake × 1</span><strong>₹299</strong></div>
+                    </div>
+                    <div class="checkout-summary-totals">
+                        <div><span>Subtotal</span><strong id="checkout-subtotal">₹837</strong></div>
+                        <div><span>Delivery fee</span><strong id="checkout-delivery-fee">₹35</strong></div>
+                        <div><span>Tax</span><strong id="checkout-tax">₹0</strong></div>
+                    </div>
+                    <div class="checkout-grand-total"><span>Estimated total</span><strong id="checkout-total">₹872</strong></div>
+                    <p class="checkout-simulation-note" id="checkout-simulation-note">Payment options are an educational simulation and do not charge a real account.</p>
+                    <p class="checkout-message" id="checkout-message" role="status" aria-live="polite"></p>
+                    <button type="submit" form="checkout-form" id="checkout-submit" class="btn btn-primary checkout-submit" disabled aria-disabled="true">Place order</button>
+                    <a href="cart.html" class="cart-continue-link">Review your cart</a>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">Cravora<span>.</span></a>
+        <p>Your cravings, our passion. 🍒</p>
+        <small>© 2026 Cravora. Made with love and a little butter.</small>
+    </footer>
+
+    <script src="js/api.js" defer></script>
+    <script src="js/checkout.js" defer></script>
+</body>
+</html>

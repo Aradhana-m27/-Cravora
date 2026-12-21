@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover a Cravora favourite and get the details before you order.">
+    <title>Dish Details | Cravora</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/customer.css">
+</head>
+
+<body class="food-detail-page">
+    <header class="navbar">
+        <a href="index.html" class="logo">Cravora<span>.</span></a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="my-orders.html">My Orders</a>
+            <a href="admin-dashboard.html" class="admin-portal-link"><span aria-hidden="true">♙</span> Admin Portal</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-link">🛒 Cart</a>
+            <a href="login.html" class="btn btn-outline">Login</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="dish-hero" id="dish-hero" aria-labelledby="dish-hero-title">
+            <div class="dish-hero-overlay">
+                <div class="dish-hero-inner">
+                    <a class="dish-back-link" href="index.html">← Back to home</a>
+                    <span class="eyebrow" id="dish-label">CRAVORA FAVOURITE</span>
+                    <h1 id="dish-hero-title">A little something delicious.</h1>
+                    <p id="dish-hero-description">Made with care, ready for your next lovely meal.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="dish-detail-section" aria-labelledby="dish-name">
+            <div class="dish-detail-layout">
+                <div class="dish-story">
+                    <span class="eyebrow">MADE FOR YOUR CRAVINGS</span>
+                    <h2 id="dish-name">Dish details</h2>
+                    <p id="dish-description">A Cravora favourite made with thoughtful ingredients and plenty of care.</p>
+                    <div class="dish-facts">
+                        <span id="dish-rating" class="rating"></span>
+                        <span class="dish-fact">⏱ <span id="dish-time">About 25 minutes</span></span>
+                    </div>
+                </div>
+
+                <aside class="dish-order-card" aria-label="Dish order summary">
+                    <span class="dish-order-label">YOUR PICK</span>
+                    <h2 id="dish-card-name">Dish</h2>
+                    <p class="dish-order-note">Price shown is a sample while Cravora’s menu is being built.</p>
+                    <strong class="dish-detail-price" id="dish-price">₹—</strong>
+                    <button class="btn btn-primary" id="dish-add-button" type="button" disabled aria-disabled="true">Add to cart</button>
+                    <p class="dish-action-message" id="dish-action-message" role="status" aria-live="polite"></p>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">Cravora<span>.</span></a>
+        <p>Your cravings, our passion. 🍒</p>
+        <small>© 2026 Cravora. Made with love and a little butter.</small>
+    </footer>
+
+    <script src="js/api.js" defer></script>
+    <script src="js/food-details.js" defer></script>
+</body>
+</html>

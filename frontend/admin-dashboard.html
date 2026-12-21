@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cravora administration dashboard preview.">
+    <title>Admin Dashboard | Cravora</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/admin.css">
+    <style>
+        body.admin-page {
+            visibility: hidden;
+        }
+    </style>
+</head>
+
+<body class="admin-page">
+    <header class="admin-topbar">
+        <a href="index.html" class="logo">Cravora<span>.</span></a>
+        <span class="admin-preview-label">ADMIN</span>
+        <a href="index.html" class="admin-site-link">← View customer site</a>
+    </header>
+
+    <div class="admin-shell">
+        <aside class="admin-sidebar">
+            <div class="admin-profile">
+                <span class="admin-avatar" aria-hidden="true">C</span>
+                <span><strong>Cravora Admin</strong><small>System overview</small></span>
+            </div>
+
+            <nav class="admin-nav" aria-label="Admin navigation">
+                <a href="#overview" class="active" aria-current="page"><span aria-hidden="true">⌂</span> Overview</a>
+                <a href="#orders"><span aria-hidden="true">▣</span> Orders</a>
+                <a href="#restaurants"><span aria-hidden="true">⌖</span> Restaurants</a>
+                <a href="#menu-management"><span aria-hidden="true">☷</span> Menu items</a>
+                <a href="#customers"><span aria-hidden="true">♙</span> Customers</a>
+                <a href="#categories"><span aria-hidden="true">▤</span> Categories</a>
+                <a href="#promotions"><span aria-hidden="true">✦</span> Promotions</a>
+                <a href="#payments"><span aria-hidden="true">₹</span> Payments</a>
+            </nav>
+
+            <div class="admin-sidebar-footer">
+                <p>Manage orders, restaurants, and menu availability.</p>
+                <a href="login.html">Sign out</a>
+            </div>
+        </aside>
+
+        <main class="admin-main" id="overview">
+            <div class="admin-page-heading">
+                <div>
+                    <span class="eyebrow">FRIDAY, 19 DECEMBER 2026</span>
+                    <h1>Good evening, Admin.</h1>
+                <p>Track orders and manage the restaurants on Cravora.</p>
+                </div>
+                <span class="admin-preview-pill" id="admin-data-note">Sample data</span>
+            </div>
+
+            <section class="admin-stats-grid" aria-label="Sample business statistics">
+                <article class="admin-stat-card">
+                    <span class="admin-stat-icon cherry-icon" aria-hidden="true">▣</span>
+                    <span class="admin-stat-label">Orders today</span>
+                    <strong id="admin-orders-today">128</strong>
+                    <small>Sample dashboard value</small>
+                </article>
+                <article class="admin-stat-card">
+                    <span class="admin-stat-icon gold-icon" aria-hidden="true">₹</span>
+                    <span class="admin-stat-label">Sales today</span>
+                    <strong id="admin-sales-today">₹42,680</strong>
+                    <small>Sample dashboard value</small>
+                </article>
+                <article class="admin-stat-card">
+                    <span class="admin-stat-icon green-icon" aria-hidden="true">⌖</span>
+                    <span class="admin-stat-label">Restaurants</span>
+                    <strong id="admin-restaurants-count">18</strong>
+                    <small>Sample dashboard value</small>
+                </article>
+                <article class="admin-stat-card">
+                    <span class="admin-stat-icon rose-icon" aria-hidden="true">♙</span>
+                    <span class="admin-stat-label">Customers</span>
+                    <strong id="admin-customers-count">1,284</strong>
+                    <small>Sample dashboard value</small>
+                </article>
+            </section>
+
+            <section class="admin-panel" id="orders" aria-labelledby="recent-orders-title">
+                <div class="admin-panel-heading">
+                    <div>
+                        <span class="eyebrow">WHAT’S HAPPENING</span>
+                        <h2 id="recent-orders-title">Recent orders</h2>
+                    </div>
+                    <span class="admin-panel-note" id="admin-orders-note">Example records</span>
+                </div>
+
+                <div class="admin-table-wrap">
+                    <table class="admin-orders-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Order</th>
+                                <th scope="col">Customer</th>
+                                <th scope="col">Restaurant</th>
+                                <th scope="col">Amount</th>
+                                <th scope="col">Status</th>
+                                <th scope="col">Update</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-recent-orders">
+                            <tr>
+                                <td>#CRV-1048</td>
+                                <td>Ananya S.</td>
+                                <td>Little Cherry Patisserie</td>
+                                <td>₹872</td>
+                                <td><span class="badge badge-preparing">Preparing</span></td>
+                            </tr>
+                            <tr>
+                                <td>#CRV-1047</td>
+                                <td>Rohan K.</td>
+                                <td>Sunday Sauce Kitchen</td>
+                                <td>₹808</td>
+                                <td><span class="badge badge-delivered">Delivered</span></td>
+                            </tr>
+                            <tr>
+                                <td>#CRV-1046</td>
+                                <td>Meera P.</td>
+                                <td>Golden Hour Café</td>
+                                <td>₹488</td>
+                                <td><span class="badge badge-preparing">Confirmed</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <div class="admin-lower-grid">
+                <section class="admin-panel" id="restaurants" aria-labelledby="top-restaurants-title">
+                    <div class="admin-panel-heading">
+                        <div>
+                            <span class="eyebrow">RESTAURANT MANAGEMENT</span>
+                            <h2 id="top-restaurants-title">Restaurants</h2>
+                        </div>
+                        <div class="admin-panel-actions"><button type="button" class="admin-refresh-button" id="add-restaurant-button" disabled>Add restaurant</button><button type="button" class="admin-panel-note admin-refresh-button" id="refresh-restaurants">Refresh</button></div>
+                    </div>
+                    <p class="admin-menu-note" id="restaurant-inventory-note">Sign in as an administrator to manage restaurants.</p>
+                    <div class="admin-menu-inventory" id="admin-restaurant-inventory"></div>
+                </section>
+
+                <section class="admin-panel admin-quick-panel" id="menu-management" aria-labelledby="quick-actions-title">
+                    <div class="admin-panel-heading">
+                        <div>
+                    <span class="eyebrow">MANAGE YOUR MENU</span>
+                            <h2 id="quick-actions-title">Quick actions</h2>
+                        </div>
+                    </div>
+                    <button type="button" class="admin-action-button" id="add-menu-item-button" disabled>Add a menu item <span aria-hidden="true">＋</span></button>
+                    <button type="button" class="admin-action-button" id="review-orders-button">Review new orders <span aria-hidden="true">→</span></button>
+                    <button type="button" class="admin-action-button" id="create-promotion-button" disabled>Create a promotion <span aria-hidden="true">✦</span></button>
+                    <p id="admin-action-note">Manage menu items, orders, restaurants, categories, customers, promotions, and payments.</p>
+                    <div class="admin-menu-inventory-heading"><h3>Menu items</h3><button type="button" id="refresh-menu-items">Refresh</button></div>
+                    <p class="admin-menu-note" id="menu-inventory-note">Sign in as an administrator to manage the menu.</p>
+                    <div class="admin-menu-inventory" id="admin-menu-inventory"></div>
+                </section>
+            </div>
+
+            <div class="admin-lower-grid admin-management-grid">
+                <section class="admin-panel" id="categories" aria-labelledby="categories-title">
+                    <div class="admin-panel-heading"><div><span class="eyebrow">MENU ORGANIZATION</span><h2 id="categories-title">Categories</h2></div><button type="button" class="admin-refresh-button" id="add-category-button" disabled>Add category</button></div>
+                    <p class="admin-menu-note" id="category-inventory-note">Administrator sign-in required.</p>
+                    <div class="admin-menu-inventory" id="admin-category-inventory"></div>
+                </section>
+                <section class="admin-panel" id="promotions" aria-labelledby="promotions-title">
+                    <div class="admin-panel-heading"><div><span class="eyebrow">OFFERS & DISCOUNTS</span><h2 id="promotions-title">Promotions</h2></div><button type="button" class="admin-refresh-button" id="add-promotion-button" disabled>Create promotion</button></div>
+                    <p class="admin-menu-note" id="promotion-inventory-note">Administrator sign-in required.</p>
+                    <div class="admin-menu-inventory" id="admin-promotion-inventory"></div>
+                </section>
+                <section class="admin-panel" id="customers" aria-labelledby="customers-title">
+                    <div class="admin-panel-heading"><div><span class="eyebrow">CUSTOMER ACCOUNTS</span><h2 id="customers-title">Customers</h2></div><button type="button" class="admin-refresh-button" id="refresh-customers">Refresh</button></div>
+                    <p class="admin-menu-note" id="customer-inventory-note">Administrator sign-in required.</p>
+                    <div class="admin-menu-inventory" id="admin-customer-inventory"></div>
+                </section>
+                <section class="admin-panel" id="payments" aria-labelledby="payments-title">
+                    <div class="admin-panel-heading"><div><span class="eyebrow">SIMULATED PAYMENT RECORDS</span><h2 id="payments-title">Payments</h2></div><button type="button" class="admin-refresh-button" id="refresh-payments">Refresh</button></div>
+                    <p class="admin-menu-note" id="payment-inventory-note">Administrator sign-in required.</p>
+                    <div class="admin-table-wrap"><table class="admin-orders-table"><thead><tr><th>Order</th><th>Customer</th><th>Method</th><th>Amount</th><th>Status</th></tr></thead><tbody id="admin-payments-table"></tbody></table></div>
+                </section>
+            </div>
+
+            <dialog class="admin-dialog" id="menu-item-dialog" aria-labelledby="menu-dialog-title">
+                <form id="menu-item-form" class="admin-form">
+                    <div class="admin-dialog-heading">
+                        <div><span class="eyebrow">MENU MANAGEMENT</span><h2 id="menu-dialog-title">Add a menu item</h2></div>
+                        <button class="admin-dialog-close" type="button" id="close-menu-dialog" aria-label="Close">×</button>
+                    </div>
+                    <label>Restaurant<select name="restaurant" id="menu-restaurant" required></select></label>
+                    <label>Category<select name="category" id="menu-category"></select></label>
+                    <label>Item name<input name="name" required maxlength="160" placeholder="e.g. Cherry Berry Tart"></label>
+                    <label>Description<textarea name="description" rows="3" placeholder="Describe the dish"></textarea></label>
+                    <div class="admin-form-row">
+                        <label>Price (₹)<input name="price" type="number" min="0.01" step="0.01" required></label>
+                        <label>Prep time (minutes)<input name="preparation_minutes" type="number" min="1" value="20" required></label>
+                    </div>
+                    <label>Image path<input name="image_path" placeholder="assets/images/dish-photo.jpg"></label>
+                    <label class="admin-checkbox"><input name="is_vegetarian" type="checkbox"> Vegetarian</label>
+                    <p class="admin-form-message" id="menu-form-message" role="status"></p>
+                    <div class="admin-dialog-actions"><button class="admin-cancel-button" type="button" id="cancel-menu-dialog">Cancel</button><button class="admin-save-button" type="submit">Save menu item</button></div>
+                </form>
+            </dialog>
+            <dialog class="admin-dialog" id="category-dialog" aria-labelledby="category-dialog-title">
+                <form id="category-form" class="admin-form">
+                    <div class="admin-dialog-heading"><div><span class="eyebrow">MENU ORGANIZATION</span><h2 id="category-dialog-title">Add category</h2></div><button class="admin-dialog-close" type="button" data-close-dialog="category-dialog" aria-label="Close">×</button></div>
+                    <label>Category name<input name="name" required maxlength="100" placeholder="e.g. Seasonal specials"></label>
+                    <label>Description<textarea name="description" rows="3"></textarea></label>
+                    <label>Image path<input name="image_path" placeholder="assets/images/category.jpg"></label>
+                    <p class="admin-form-message" id="category-form-message" role="status"></p>
+                    <div class="admin-dialog-actions"><button class="admin-cancel-button" type="button" data-close-dialog="category-dialog">Cancel</button><button class="admin-save-button" type="submit">Save category</button></div>
+                </form>
+            </dialog>
+            <dialog class="admin-dialog" id="restaurant-dialog" aria-labelledby="restaurant-dialog-title">
+                <form id="restaurant-form" class="admin-form">
+                    <div class="admin-dialog-heading"><div><span class="eyebrow">RESTAURANT MANAGEMENT</span><h2 id="restaurant-dialog-title">Add restaurant</h2></div><button class="admin-dialog-close" type="button" data-close-dialog="restaurant-dialog" aria-label="Close">×</button></div>
+                    <label>Restaurant name<input name="name" required maxlength="160"></label>
+                    <label>Cuisine type<input name="cuisine_type" required maxlength="100" placeholder="Bakery · Desserts"></label>
+                    <label>Description<textarea name="description" rows="3"></textarea></label>
+                    <label>Street address<input name="street_address" maxlength="255"></label>
+                    <div class="admin-form-row"><label>City<input name="city" maxlength="100"></label><label>Postal code<input name="postal_code" maxlength="20"></label></div>
+                    <label>Image path<input name="image_path" placeholder="assets/images/restaurant.jpg"></label>
+                    <label>Restaurant manager<select name="manager" id="restaurant-manager-select"><option value="">No manager assigned</option></select></label>
+                    <div class="admin-form-row"><label>Rating<input name="rating" type="number" min="0" max="5" step="0.1" value="0"></label><label>Delivery fee (₹)<input name="delivery_fee" type="number" min="0" step="0.01" value="0"></label></div>
+                    <div class="admin-form-row"><label>Minimum delivery (minutes)<input name="minimum_delivery_minutes" type="number" min="1" value="20"></label><label>Maximum delivery (minutes)<input name="maximum_delivery_minutes" type="number" min="1" value="40"></label></div>
+                    <label class="admin-checkbox"><input name="is_available" type="checkbox" checked> Open for orders</label>
+                    <p class="admin-form-message" id="restaurant-form-message" role="status"></p>
+                    <div class="admin-dialog-actions"><button class="admin-cancel-button" type="button" data-close-dialog="restaurant-dialog">Cancel</button><button class="admin-save-button" type="submit">Save restaurant</button></div>
+                </form>
+            </dialog>
+            <dialog class="admin-dialog" id="promotion-dialog" aria-labelledby="promotion-dialog-title">
+                <form id="promotion-form" class="admin-form">
+                    <div class="admin-dialog-heading"><div><span class="eyebrow">OFFERS & DISCOUNTS</span><h2 id="promotion-dialog-title">Create promotion</h2></div><button class="admin-dialog-close" type="button" data-close-dialog="promotion-dialog" aria-label="Close">×</button></div>
+                    <label>Coupon code<input name="code" required maxlength="40" placeholder="e.g. CRAVORA10"></label>
+                    <div class="admin-form-row"><label>Discount type<select name="discount_type"><option value="percentage">Percentage</option><option value="fixed">Fixed amount (₹)</option></select></label><label>Discount value<input name="discount_value" type="number" min="0.01" step="0.01" required></label></div>
+                    <div class="admin-form-row"><label>Minimum order (₹)<input name="minimum_order_amount" type="number" min="0" step="0.01" value="0"></label><label>Maximum discount (₹)<input name="maximum_discount" type="number" min="0" step="0.01"></label></div>
+                    <div class="admin-form-row"><label>Starts at<input name="starts_at" type="datetime-local" required></label><label>Expires at<input name="expires_at" type="datetime-local" required></label></div>
+                    <label>Usage limit (optional)<input name="usage_limit" type="number" min="1"></label>
+                    <p class="admin-form-message" id="promotion-form-message" role="status"></p>
+                    <div class="admin-dialog-actions"><button class="admin-cancel-button" type="button" data-close-dialog="promotion-dialog">Cancel</button><button class="admin-save-button" type="submit">Save promotion</button></div>
+                </form>
+            </dialog>
+        </main>
+    </div>
+
+    <script src="js/api.js" defer></script>
+    <script src="js/admin.js" defer></script>
+</body>
+</html>

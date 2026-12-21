@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment secrets
+.env
+
+# Django
+backend/db.sqlite3
+backend/staticfiles/
+
+# Mac
+.DS_Store
+
+# VS Code
+.vscode/
