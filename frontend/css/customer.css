@@ -2251,3 +2251,60 @@
         margin: 0;
     }
 }
+/* CRAVORA — CHERRY & BUTTER GRADIENT BACKGROUNDS */
+
+/* Hero background */
+.home-page .hero {
+    isolation: isolate;
+}
+
+.home-page .hero::before {
+    z-index: -1;
+}
+
+.home-page .hero::after {
+    content: "";
+    position: absolute;
+    inset: 18px -5vw;
+    z-index: -1;
+    border-radius: 32px;
+    background: linear-gradient(
+        120deg,
+        #F0D9C8 0%,
+        #EBC9C1 45%,
+        #E8C27A 100%
+    );
+    pointer-events: none;
+}
+
+/* What's on your mind background */
+.home-page .popular-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.home-page .popular-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        120deg,
+        #E8CFC4 0%,
+        #E8D6C5 50%,
+        #E8C27A 100%
+    );
+    pointer-events: none;
+}
+
+.home-page .popular-section > * {
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 700px) {
+    .home-page .hero::after {
+        inset: 10px -3vw;
+    }
+}

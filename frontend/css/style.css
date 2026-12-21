@@ -554,3 +554,86 @@ button {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* ========================================
+   CRAVORA LOGIN SUCCESS NOTIFICATION
+======================================== */
+
+.cravora-success-toast {
+    position: fixed;
+    top: 100px;
+    right: 28px;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: min(390px, calc(100% - 36px));
+    padding: 19px 20px;
+    background: #FFF8F1;
+    border: 1px solid #E8C27A;
+    border-left: 5px solid #B0123A;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(58, 13, 27, 0.18);
+    opacity: 0;
+    transform: translateX(35px);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+    pointer-events: none;
+}
+
+.cravora-success-toast.show {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+}
+
+.success-toast-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #B0123A;
+    color: #FFF8F1;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.success-toast-content {
+    flex: 1;
+}
+
+.success-toast-content strong {
+    display: block;
+    color: #3A0D1B;
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.success-toast-content p {
+    color: #6B4A50;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.success-toast-close {
+    align-self: flex-start;
+    border: none;
+    background: transparent;
+    color: #3A0D1B;
+    font-size: 23px;
+    cursor: pointer;
+    padding: 0;
+}
+
+@media (max-width: 480px) {
+    .cravora-success-toast {
+        top: 85px;
+        right: 12px;
+        width: calc(100% - 24px);
+    }
+}
+

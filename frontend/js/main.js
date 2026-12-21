@@ -1,4 +1,55 @@
 
+function showLoginSuccess() {
+    const successData = sessionStorage.getItem("cravoraLoginSuccess");
+
+    if (!successData) return;
+
+    sessionStorage.removeItem("cravoraLoginSuccess");
+
+    let loginInfo;
+
+    try {
+        loginInfo = JSON.parse(successData);
+    } catch (error) {
+        return;
+    }
+
+    const isRegistering = loginInfo.type === "register";
+
+    const toast = document.createElement("div");
+    toast.className = "cravora-success-toast";
+    toast.setAttribute("role", "status");
+
+    toast.innerHTML = `
+        <div class="success-toast-icon">✓</div>
+        <div class="success-toast-content">
+            <strong>${isRegistering ? "Welcome to Cravora!" : "Login successful!"}</strong>
+            <p>${isRegistering
+                ? "Your account is ready. Let's find something delicious!"
+                : "Welcome back! We're happy to see you again."}</p>
+        </div>
+        <button class="success-toast-close" aria-label="Dismiss notification">×</button>
+    `;
+
+    document.body.appendChild(toast);
+
+    requestAnimationFrame(() => {
+        toast.classList.add("show");
+    });
+
+    const dismissToast = () => {
+        toast.classList.remove("show");
+        window.setTimeout(() => toast.remove(), 350);
+    };
+
+    toast.querySelector(".success-toast-close")
+        .addEventListener("click", dismissToast);
+
+    window.setTimeout(dismissToast, 4500);
+}
+
+showLoginSuccess();
+
 async function loadPopularItems() {
     const foodCards = [...document.querySelectorAll(".food-card[data-item-slug]")];
 
