@@ -15,3 +15,8 @@ backend/staticfiles/
 
 # VS Code
 .vscode/
+
+# React frontend build output and dependencies
+frontend/react-app/node_modules/
+frontend/react-app/dist/
+frontend/react-app/.vite/

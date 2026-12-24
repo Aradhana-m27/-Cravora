@@ -340,3 +340,10 @@ textarea:focus-visible {
         scroll-behavior: auto !important;
     }
 }
+.btn-added {
+    background-color: #F5DCE3;
+    color: #B0123A;
+    border: 1px solid #B0123A;
+    cursor: default;
+    opacity: 1;
+}

@@ -733,3 +733,23 @@
         padding: 17px;
     }
 }
+
+.admin-dialog-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 14px;
+    background: rgb(35 15 25 / 55%);
+    backdrop-filter: blur(3px);
+}
+
+.admin-dialog {
+    position: relative;
+    inset: auto;
+    margin: 0;
+    max-height: calc(100vh - 28px);
+    overflow-y: auto;
+}
